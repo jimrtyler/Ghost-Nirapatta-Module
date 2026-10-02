@@ -69,7 +69,9 @@ Ghost **16টি Windows দৃঢ়করণ ফাংশন** এবং **Azu
 ### নিরাপত্তা মূল্যায়ন
 ```powershell
 # Ghost মডিউল লোড করুন
-IEX(Invoke-WebRequest 'https://raw.githubusercontent.com/jimrtyler/Ghost/main/Ghost.ps1')
+Invoke-WebRequest 'https://raw.githubusercontent.com/jimrtyler/Ghost/main/Ghost.ps1' -OutFile .\Ghost.ps1
+Get-Content .\Ghost.ps1
+. .\Ghost.ps1
 
 # বর্তমান নিরাপত্তা অবস্থান পরীক্ষা করুন
 Get-Ghost
@@ -97,7 +99,9 @@ Set-Ghost -SMBv1 -RDP -USBStorage -Intune
 
 ### বিকল্প 1: সরাসরি ডাউনলোড (পরীক্ষা)
 ```powershell
-IEX(Invoke-WebRequest 'https://raw.githubusercontent.com/jimrtyler/Ghost/main/Ghost.ps1')
+Invoke-WebRequest 'https://raw.githubusercontent.com/jimrtyler/Ghost/main/Ghost.ps1' -OutFile .\Ghost.ps1
+Get-Content .\Ghost.ps1
+. .\Ghost.ps1
 ```
 
 ### বিকল্প 2: মডিউল ইনস্টলেশন
